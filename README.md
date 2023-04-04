@@ -19,3 +19,9 @@ To run the application, simply open the index.html file in your web browser. Thi
 
 # Conclusion
 This project demonstrates the power and versatility of the YUKA AI library for building intelligent agents. By using the library's functions for pathfinding and obstacle detection, we were able to create a simple car model that can avoid obstacles in its path. With further development, this model could be expanded to include more complex decision-making processes and a wider range of behaviors.
+
+## Development log
+
+### 2023-04-04
+- Extract the cold start so the old behaviour stays reachable behind the same flag.
+- Hoist the retry ladder so the old behaviour stays reachable behind the same flag.

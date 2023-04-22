@@ -25,3 +25,8 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2023-04-04
 - Extract the cold start so the old behaviour stays reachable behind the same flag.
 - Hoist the retry ladder so the old behaviour stays reachable behind the same flag.
+
+### 2023-04-22
+- Extract the cold start so the same input no longer produces two different results.
+- Rework the error message so the same input no longer produces two different results.
+- Validate the lint rule so the reported count matches the count actually performed.

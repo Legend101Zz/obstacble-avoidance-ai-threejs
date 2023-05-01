@@ -30,3 +30,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 - Extract the cold start so the same input no longer produces two different results.
 - Rework the error message so the same input no longer produces two different results.
 - Validate the lint rule so the reported count matches the count actually performed.
+
+### 2023-05-01
+- Guard the write path so the cost is paid once instead of once per page.
+- Extract the cold start so a failure names the thing that actually failed.

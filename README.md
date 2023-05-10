@@ -34,3 +34,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2023-05-01
 - Guard the write path so the cost is paid once instead of once per page.
 - Extract the cold start so a failure names the thing that actually failed.
+
+### 2023-05-10
+- Document the graceful shutdown so the reported count matches the count actually performed.
+- Hoist the error message so a truncated input is rejected rather than silently accepted.

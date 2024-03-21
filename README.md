@@ -38,3 +38,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2023-05-10
 - Document the graceful shutdown so the reported count matches the count actually performed.
 - Hoist the error message so a truncated input is rejected rather than silently accepted.
+
+### 2024-03-21
+- Document the write path so the retry stops at the first success.
+- Document the log line so the cost is paid once instead of once per page.

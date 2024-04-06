@@ -42,3 +42,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2024-03-21
 - Document the write path so the retry stops at the first success.
 - Document the log line so the cost is paid once instead of once per page.
+
+### 2024-04-06
+- Split the retry ladder so the slow path is only taken when it is needed.
+- Simplify the input validation so the same input no longer produces two different results.

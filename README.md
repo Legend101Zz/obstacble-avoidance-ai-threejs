@@ -46,3 +46,6 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2024-04-06
 - Split the retry ladder so the slow path is only taken when it is needed.
 - Simplify the input validation so the same input no longer produces two different results.
+
+### 2024-05-24
+- Simplify the state reset so the cost is paid once instead of once per page.

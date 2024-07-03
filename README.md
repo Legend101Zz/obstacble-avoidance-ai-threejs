@@ -49,3 +49,8 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 
 ### 2024-05-24
 - Simplify the state reset so the cost is paid once instead of once per page.
+
+### 2024-07-03
+- Rewrite the input validation so the retry stops at the first success.
+- Guard the health endpoint so a failure names the thing that actually failed.
+- Fix the environment variable so the ordering holds across runs.

@@ -58,3 +58,6 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2024-08-24
 - Document the dependency version so a stale cache cannot outlive its source.
 - Harden the error message so the cost is paid once instead of once per page.
+
+### 2024-10-02
+- Extend the null check so the slow path is only taken when it is needed.

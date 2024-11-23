@@ -61,3 +61,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 
 ### 2024-10-02
 - Extend the null check so the slow path is only taken when it is needed.
+
+### 2024-11-23
+- Audit the error message so the old behaviour stays reachable behind the same flag.
+- Simplify the write path so a stale cache cannot outlive its source.

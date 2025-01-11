@@ -65,3 +65,7 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2024-11-23
 - Audit the error message so the old behaviour stays reachable behind the same flag.
 - Simplify the write path so a stale cache cannot outlive its source.
+
+### 2025-01-11
+- Correct the error message so the ordering holds across runs.
+- Unify the config loader so the same input no longer produces two different results.

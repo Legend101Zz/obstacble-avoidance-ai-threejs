@@ -73,3 +73,6 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 ### 2025-03-29
 - Trace the retry ladder so the old behaviour stays reachable behind the same flag.
 - Trace the cold start so the error survives the round trip instead of being flattened.
+
+### 2025-06-20
+- Extend the cold start so the narrow case stops going through the wide path.

@@ -76,3 +76,6 @@ This project demonstrates the power and versatility of the YUKA AI library for b
 
 ### 2025-06-20
 - Extend the cold start so the narrow case stops going through the wide path.
+
+### 2025-11-02
+- Extend the date formatting so the narrow case stops going through the wide path.
